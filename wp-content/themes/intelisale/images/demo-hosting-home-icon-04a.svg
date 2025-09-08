@@ -1,0 +1,33 @@
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="28.02" height="22" viewBox="0 0 28.02 22">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ebebeb;
+      }
+
+      .cls-2 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-3 {
+        fill: #3d8cf2;
+      }
+
+      .cls-4 {
+        fill: url(#linear-gradient-2);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="-122.72" y1="131.97" x2="-123.72" y2="131.14" gradientTransform="matrix(14.13, 0, 0, -5.03, 1750.43, 668.28)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#3b4fe2"/>
+      <stop offset="1" stop-color="#152bca"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="13.47" y1="14.73" x2="28.02" y2="14.73" gradientTransform="matrix(1, 0, 0, 1, 0, 0)" xlink:href="#linear-gradient"/>
+  </defs>
+  <g id="Email_Notice" data-name="Email Notice">
+    <path id="Path_412" data-name="Path 412" class="cls-1" d="M19,0H3A3,3,0,0,0,0,3V14a3,3,0,0,0,3,3H21a1,1,0,0,0,1-1V3A3,3,0,0,0,19,0Z"/>
+    <path id="Path_413" data-name="Path 413" class="cls-2" d="M11,9a1,1,0,0,1-.45-.11l-6-3A1,1,0,1,1,5.32,4l.13.07L11,6.88l5.55-2.77a1,1,0,1,1,1,1.71l-.13.07-6,3A1,1,0,0,1,11,9Z"/>
+    <path id="Path_414" data-name="Path 414" class="cls-3" d="M21,16a1,1,0,0,1-1-1V12a1,1,0,0,1,2,0v3A1,1,0,0,1,21,16Z"/>
+    <path id="Path_415" data-name="Path 415" class="cls-3" d="M21,19a1,1,0,1,1,1-1A1,1,0,0,1,21,19Z"/>
+  </g>
+  <path class="cls-4" d="M28,21.62l-.37-1.45a2.07,2.07,0,0,0-1.38-1.5l-2.67-.89c-.65-.27-.95-1.32-1-1.72a2.56,2.56,0,0,0,.89-1.64.55.55,0,0,1,.07-.31.28.28,0,0,0,.21-.18,4.33,4.33,0,0,0,.33-1.33s0,0,0-.07a.8.8,0,0,0-.3-.44V10.48c0-1-.29-1.38-.61-1.61-.06-.47-.56-1.42-2.42-1.42a3.17,3.17,0,0,0-3,3v1.61a.73.73,0,0,0-.29.44.17.17,0,0,0,0,.07,4.62,4.62,0,0,0,.32,1.33.28.28,0,0,0,.18.17s.1.11.1.32a2.53,2.53,0,0,0,.9,1.64c-.07.4-.36,1.45-1,1.71l-2.69.9a2.09,2.09,0,0,0-1.39,1.5l-.36,1.45a.3.3,0,0,0,.22.37h14a.31.31,0,0,0,.31-.3S28,21.65,28,21.62Z"/>
+</svg>
